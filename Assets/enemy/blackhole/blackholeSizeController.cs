@@ -23,6 +23,5 @@ public class blackholeSizeController : MonoBehaviour
             hereScale = Mathf.Min(hereScale+plus,maxScale);
             gameObject.transform.localScale = new Vector3(hereScale, hereScale, gameObject.transform.localScale.z);
         }
-        Debug.Log(hereScale);
     }
 }

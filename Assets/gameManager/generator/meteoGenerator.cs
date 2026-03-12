@@ -7,7 +7,7 @@ public class meteoGenerator : MonoBehaviour
     public float coolTime = 5f;
 
     Camera cam;
-
+    public GameObject meteos;
 
     [Header("meteo")]
     [SerializeField] GameObject[] meteoPrefab;
@@ -38,7 +38,7 @@ public class meteoGenerator : MonoBehaviour
                 corners[i].z = 0;
             }
 
-            Instantiate(meteoPrefab[idx],corners[idx2],Quaternion.identity);
+            Instantiate(meteoPrefab[idx],corners[idx2],Quaternion.identity,meteos.transform);
         }
     }
 }
